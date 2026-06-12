@@ -22,7 +22,7 @@ const pictures = [
 
 const AllPictures = pictures.map((val) =>
           <div key={val.title} className="flex justify-center">
-            <div className="flex gap-2 flex-col items-center bg-neutral-700 rounded-3xl p-5 cursor-pointer shadow-lg hover:-translate-y-1.5 hover:shadow-lg hover:shadow-mauve-400 transition">
+            <div className="flex gap-2 flex-col items-center bg-neutral-700 rounded-3xl p-5 cursor-pointer shadow-lg [*&:hover]:-translate-y-1.5 [*&:hover]:shadow-lg [*&:hover]:shadow-mauve-400 transition">
               <p>"{val.title}"</p>
               <img src="#" alt="фото" className="bg-black w-50 h-50 rounded-lg" />
               <p>Цена: {val.price}</p>
@@ -36,7 +36,7 @@ export default function Home() {
         <img className="w-9 h-9" src="https://img.icons8.com/liquid-glass/48/paint-palette.png" alt="paint-palette"/>
       <h1 className="text-2xl">Картины</h1>
       </div>
-      <div className="pictures grid grid-cols-3 gap-y-16 mx-auto mt-10">
+      <div className="pictures grid grid-cols-1 lg:grid-cols-3 gap-y-16 mx-auto mt-10 md">
          {AllPictures}
       </div>
     </div>
