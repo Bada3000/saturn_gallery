@@ -1,6 +1,4 @@
-import { h1 } from "framer-motion/client";
 import Image from "next/image";
-
 const pictures = [
   {
     'title': 'Будда',
@@ -22,9 +20,9 @@ const pictures = [
 
 const AllPictures = pictures.map((val) =>
           <div key={val.title} className="flex justify-center">
-            <div className="flex gap-2 flex-col items-center bg-neutral-700 rounded-3xl p-5 cursor-pointer shadow-lg [*&:hover]:-translate-y-1.5 [*&:hover]:shadow-lg [*&:hover]:shadow-mauve-400 transition">
+            <div className="group flex gap-2 flex-col items-center bg-neutral-700 rounded-3xl p-5 cursor-pointer shadow-lg [*&:hover]:-translate-y-1.5 [*&:hover]:shadow-lg [*&:hover]:shadow-mauve-400 transition">
               <p>"{val.title}"</p>
-              <img src="#" alt="фото" className="bg-black w-50 h-50 rounded-lg" />
+              <img src="https://placehold.co/400x400" alt="фото" className="bg-black w-50 h-50 rounded-lg group-hover:scale-105 transition-all hov" />
               <p>Цена: {val.price}</p>
             </div>
           </div>
